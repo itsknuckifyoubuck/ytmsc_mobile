@@ -1,2 +1,26 @@
-# ytmsc_mobile
-Offline music downloader &amp; ID3 tagger for Android and iOS built with Flutter. Downloads singles and full albums from YouTube Music and SoundCloud, converts to MP3, embeds square album artwork, and writes clean ID3v2 metadata.
+# YTMSC Mobile
+
+A cross-platform Flutter app for downloading music from **YouTube Music** and **SoundCloud** for offline listening, with automatic **MP3 conversion**, **1:1 cover art cropping**, and **ID3v2 metadata tagging**.
+
+## Features
+
+- **YouTube Music & SoundCloud support** — download single tracks or full albums/playlists from a single link.
+- **Automatic MP3 conversion** — transcodes downloaded audio streams to MP3 using FFmpeg.
+- **Clean ID3v2 metadata** — automatically parses and embeds track title, artist, album artist, album name, and track number.
+- **Square cover art (`1:1`)** — fetches native square artwork from YouTube Music or center-crops video thumbnails into high-res square covers.
+- **Download queue** — live progress tracking, retry handling, and status overview for queued, completed, and failed items.
+- **Cross-platform storage** — saves directly to user-selected directories on Android and exposes downloaded tracks in the iOS **Files** app (`On My iPhone → YTMSC`).
+
+## Tech Stack
+
+- **Flutter / Dart**
+- `youtube_explode_dart` + InnerTube API fallbacks
+- `ffmpeg_kit_flutter_new_audio` for audio transcoding & ID3 tagging
+- `image` for cover art processing
+
+## Building
+
+### Android
+```bash
+flutter pub get
+flutter build apk --release --split-per-abi
