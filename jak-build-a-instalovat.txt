@@ -1,0 +1,3 @@
+flutter pub add image && flutter build apk --release --split-per-abi
+
+adb install -r build/app/outputs/flutter-apk/app-arm64-v8a-release.apk
