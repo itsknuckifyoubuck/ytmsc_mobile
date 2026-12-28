@@ -24,3 +24,19 @@ A cross-platform Flutter app for downloading music from **YouTube Music** and **
 ```bash
 flutter pub get
 flutter build apk --release --split-per-abi
+```
+
+### iOS (Unsigned IPA)
+```bash
+flutter pub get
+cd ios && pod install && cd ..
+flutter build ios --release --no-codesign
+mkdir -p Payload && cp -r build/ios/iphoneos/Runner.app Payload/
+zip -r ytmsc_mobile-unsigned.ipa Payload
+```
+
+Unsigned `.ipa` builds are also generated automatically via GitHub Actions on every push to `main`.
+
+## Disclaimer
+
+This project is intended for personal, educational, and offline archival use only. Please respect copyright laws and the terms of service of the respective platforms.
