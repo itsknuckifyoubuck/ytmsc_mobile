@@ -1,0 +1,27 @@
+name: ytmsc_mobile
+description: Minimalist monochrome YouTube Music & SoundCloud downloader with ID3v2.3 library organization.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  youtube_explode_dart: ^3.0.0
+  http: ^1.2.2
+  path_provider: ^2.1.4
+  file_picker: ^13.6.3
+  shared_preferences: ^2.3.2
+  permission_handler: ^11.3.1
+  ffmpeg_kit_flutter_new_audio: ^4.0.2
+  image: ^4.15.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
